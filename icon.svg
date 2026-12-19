@@ -1,0 +1,20 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M10.5 29.5V7" stroke="url(#session-activity-pole)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M10.5 8.2h15.4l-4.1 5.6 4.1 5.6H10.5z" fill="url(#session-activity-flag)" />
+  <circle cx="26" cy="25.5" r="4.2" fill="url(#session-activity-badge)" />
+  <path d="M25.9 23.6v1.9l1.4.9" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <defs>
+    <linearGradient id="session-activity-pole" x1="10" y1="6" x2="10" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6FB4F2" />
+      <stop offset="1" stop-color="#3F63D8" />
+    </linearGradient>
+    <linearGradient id="session-activity-flag" x1="12" y1="8" x2="26" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4FD1A5" />
+      <stop offset="1" stop-color="#1F9E74" />
+    </linearGradient>
+    <linearGradient id="session-activity-badge" x1="22" y1="21" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F5B55A" />
+      <stop offset="1" stop-color="#DD7A22" />
+    </linearGradient>
+  </defs>
+</svg>

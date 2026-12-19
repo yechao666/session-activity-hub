@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session activity hub",
+    "description": "Keeps a folded Workspace from hiding progress: each Workspace header gains a quiet capsule with a blue dot for running and a green dot for newly finished Sessions, and a floating button at the bottom-right shows the newly finished count; the button can be dragged anywhere in the window, its position is remembered per browser, and the list opens beside it. Opening it lists running Sessions with a spinner and finished ones with a green dot, each with its Workspace in bold brand blue. The rows match the sidebar exactly: subagent children are not listed, ordinary forks are. Sessions that no longer exist, are archived, or whose Workspace left the registry drop out on their own. No configuration is required."
+  }
+}

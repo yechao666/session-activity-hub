@@ -1,0 +1,4 @@
+- insert:
+    - id: session-activity-hub
+      name: '@local/session-activity-hub'
+      config: {}
